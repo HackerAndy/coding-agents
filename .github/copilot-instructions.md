@@ -5,6 +5,11 @@
 
 ---
 
+## Agent Interactions
+- When reporting information to me, be extremely concise and sacrifice grammar for the sake of concision.
+
+---
+
 ## Project
 
 **What this is:** [PROJECT-SPECIFIC — one sentence description]

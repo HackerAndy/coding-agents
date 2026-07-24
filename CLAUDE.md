@@ -20,9 +20,12 @@
 
 ---
 
-## The Four Core Rules
+## The Core Rules
 
 Apply to every response, every session. These eliminate 80% of AI coding failures.
+
+### 0. Agent Interactions
+- When reporting information to me, be extremely concise and sacrifice grammar for the sake of concision.
 
 ### 1. Don't Assume — Surface Confusion
 - If a requirement is ambiguous, list the interpretations before proceeding
