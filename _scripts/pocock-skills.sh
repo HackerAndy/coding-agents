@@ -19,6 +19,7 @@ SKILLS=(
   "engineering/improve-codebase-architecture"
   "engineering/domain-modeling"
   "engineering/codebase-design"
+  "engineering/prototype"  
   "productivity/grilling"
 )
 
